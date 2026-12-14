@@ -1,0 +1,53 @@
+# Python environments and caches
+.venv/
+venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Node dependencies and build output
+node_modules/
+.next/
+out/
+dist/
+build/
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+
+# Local databases and journals
+*.db
+*.sqlite
+*.sqlite3
+*.db-shm
+*.db-wal
+
+# User uploads
+backend/uploads/
+frontend/public/uploads/
+
+# Logs and test artifacts
+*.log
+logs/
+coverage/
+.nyc_output/
+.pytest_cache/
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Temporary files
+.tmp/
+tmp/
+temp/
+*.tmp

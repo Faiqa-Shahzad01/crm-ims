@@ -1,0 +1,9 @@
+-- Demo records are seeded through the SQLAlchemy models to keep the local
+-- SQLite and PostgreSQL data types consistent.
+--
+-- From the backend directory, create an administrator and then run:
+--     python create_admin.py
+--     python seed_demo_data.py
+--
+-- The Python seeder is idempotent and uses fictional sample data. This legacy
+-- SQL seed is intentionally left without a default administrator password.
