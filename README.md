@@ -184,7 +184,56 @@ Open <http://localhost:3000> and sign in with the administrator username and pas
 
 ## Screenshots
 
-Verified screenshots will be added to the `screenshots/` directory after a local run with the demo data loaded. Do not add screenshots containing passwords, tokens, private customer data, or other secrets.
+The following screenshots showcase the main features and workflows of CRM-IMS.
+
+### Login
+![Login](screenshots/login.png)
+
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
+![Dashboard Analytics](screenshots/dashboard-analytics.png)
+
+### Customers
+![Customers List](screenshots/customers-list.png)
+![Create Customer](screenshots/create-customer.png)
+
+### Products
+![Products List](screenshots/products-list.png)
+![Create Product](screenshots/create-product.png)
+
+### Suppliers
+![Suppliers List](screenshots/suppliers-list.png)
+![Add Supplier](screenshots/add-suppliers.png)
+
+### Warehouses
+![Warehouses List](screenshots/warehouses-list.png)
+![Create Warehouse](screenshots/create-warehouse.png)
+
+### Inventory
+![Inventory Management](screenshots/inventory.png)
+
+### Purchase Orders
+![Purchase Orders List](screenshots/purchase-orders-list.png)
+![Create Purchase Order](screenshots/create-purchase-order.png)
+
+### Sales Orders
+![Sales Orders List](screenshots/orders-list.png)
+![Create Sales Order](screenshots/create-new-order.png)
+
+### Leads
+![Leads](screenshots/leads.png)
+
+### Reports
+![Reports 1](screenshots/reports-1.png)
+![Reports 2](screenshots/reports-2.png)
+![Reports 3](screenshots/reports-3.png)
+![Reports 4](screenshots/reports-4.png)
+![Reports 5](screenshots/reports-5.png)
+
+### Users
+![Users](screenshots/users-list.png)
+
+> Screenshots use fictional demo data. No real customer information or credentials should be included.
 
 ## Security and deployment notes
 
